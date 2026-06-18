@@ -1,0 +1,169 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f8fbff;
+color:#1e293b;
+}
+
+.navbar{
+position:fixed;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:20px 8%;
+background:white;
+box-shadow:0 2px 20px rgba(0,0,0,.05);
+z-index:1000;
+}
+
+.nav-links{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#2563eb;
+font-weight:600;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:120px 10%;
+gap:50px;
+}
+
+.hero-text h1{
+font-size:60px;
+}
+
+.hero-text span{
+color:#2563eb;
+}
+
+.hero-image img{
+width:350px;
+border-radius:30px;
+box-shadow:0 20px 40px rgba(37,99,235,.2);
+}
+
+.btn{
+padding:12px 28px;
+background:#2563eb;
+color:white;
+border-radius:50px;
+text-decoration:none;
+border:none;
+cursor:pointer;
+}
+
+.btn-outline{
+padding:12px 28px;
+border:2px solid #2563eb;
+border-radius:50px;
+text-decoration:none;
+color:#2563eb;
+}
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+font-size:40px;
+margin-bottom:40px;
+color:#2563eb;
+}
+
+.card,
+.timeline-card,
+.project-card,
+.service-card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.05);
+}
+
+.services-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.service-card{
+text-align:center;
+transition:.3s;
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+}
+
+.service-card i{
+font-size:50px;
+color:#2563eb;
+}
+
+.slider{
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.slides{
+display:flex;
+overflow:hidden;
+gap:20px;
+}
+
+.slides img{
+width:350px;
+border-radius:20px;
+}
+
+.apps-slider{
+display:flex;
+justify-content:center;
+gap:50px;
+flex-wrap:wrap;
+}
+
+.apps-slider img{
+width:90px;
+transition:.3s;
+}
+
+.apps-slider img:hover{
+transform:scale(1.15);
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:20px;
+max-width:600px;
+}
+
+input,textarea{
+padding:15px;
+border-radius:12px;
+border:1px solid #dbeafe;
+}
+
+textarea{
+height:150px;
+}
